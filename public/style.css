@@ -1,7 +1,48 @@
 @font-face {
-    font-family: "Neue Montreal";
-    src: url("fonts/PPNeueMontreal-Semibold.otf") format("opentype");
-    font-weight: 600;
-    font-display: swap;
+  font-family: "Neue Montreal";
+  src: url("fonts/PPNeueMontreal-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-display: swap;
 }
 
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Neue Montreal", Arial, sans-serif;
+  font-weight: 600;
+  color: #141414;
+}
+
+main {
+  --edge: 1.953125vw;
+  position: relative;
+  isolation: isolate;
+  min-height: max(100svh, 58vw);
+  padding: var(--edge);
+  background: #eaeaea;
+}
+
+main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: url("utilities/sun-ray.png") center / auto 100% no-repeat;
+}
+
+h1 {
+  margin: 0 0 3.9vw;
+  font-size: 5vw;
+  line-height: 1.1;
+  font-weight: inherit;
+}
+
+.intro p {
+  margin: 0;
+  width: 22.1vw;
+  font-size: 1.25vw;
+  line-height: 1.1875;
+  color: #080808;
+}
