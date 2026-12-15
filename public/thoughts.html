@@ -1,1 +1,54 @@
-window.though
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ayush's personal website">
+  <title>Thoughts — Ayush</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="thoughts-data.js"></script>
+  <script defer src="home.js"></script>
+  <script defer src="thoughts.js"></script>
+</head>
+<body class="thoughts-page">
+  <div id="home">
+    <main>
+      <header class="thoughts-heading"><h1>thoughts -- my own</h1></header>
+      <div class="thoughts-content">
+        <ul class="thought-list" aria-label="Thoughts"></ul>
+        <article class="thought-article" hidden>
+          <div class="thought-title"><h2></h2><time class="thought-date"></time></div>
+          <div class="thought-copy"></div>
+          <a class="back-to-thoughts" href="thoughts.html">← all thoughts</a>
+        </article>
+      </div>
+      <aside class="location" aria-label="Local time in New Delhi">
+        <strong>NEW DELHI, IN</strong>
+        <time class="local-clock"></time>
+      </aside>
+      <section class="hero" aria-label="Featured images" hidden>
+        <img class="hero-image" alt="" hidden>
+        <p class="gallery-status" role="status">No images yet</p>
+        <div class="controls">
+          <button type="button" aria-label="Previous image" disabled>
+            <img src="utilities/arrow-left.svg" alt="">
+          </button>
+          <button type="button" aria-label="Next image" disabled>
+            <img src="utilities/arrow-right.svg" alt="">
+          </button>
+        </div>
+      </section>
+      <footer>
+        <nav aria-label="Primary">
+          <a href="index.html">home</a>
+          <a href="bloho.html">bloho</a>
+          <a href="cova.html">cova</a>
+          <a href="archive.html" target="_blank" rel="noopener noreferrer" aria-label="archive (opens in a new tab)">archive</a>
+          <a href="thoughts.html" aria-current="page">thoughts</a>
+        </nav>
+        <small>2026 © [FINAL]. ALL RIGHTS RESERVED</small>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

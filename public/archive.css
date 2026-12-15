@@ -1,0 +1,72 @@
+.archive-page { --ray-bottom: max(9svh, env(safe-area-inset-bottom)); background: #000; color: #eee; }
+.archive-main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  padding: 7.5svh 0 9svh;
+  background: #000;
+}
+.archive-main::after { display: none; }
+.archive-header { display: flex; justify-content: center; }
+.archive-brand { position: relative; display: block; width: clamp(260px, 30vw, 725px); max-width: 85vw; }
+.archive-logo { display: block; width: 100%; height: auto; }
+.archive-animation { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 220ms ease; }
+.archive-brand.is-playing .archive-animation { opacity: 1; }
+.archive-brand.is-playing .archive-logo { visibility: hidden; }
+.archive-brand:focus-visible { outline: 2px solid #eee; }
+.archive-gallery { margin: 10svh auto 0; width: 96vw; }
+.archive-track { display: flex; flex-direction: column; gap: 4vw; }
+.archive-image { position: relative; width: 100%; margin: 0; background: #050505; min-height: 40svh; }
+.archive-image.is-loaded { min-height: 0; }
+.archive-image img { display: block; width: 100%; height: auto; }
+.archive-image.is-unavailable::after { content: "Image unavailable"; position: absolute; inset: 45% 0 auto; text-align: center; color: #777; }
+.archive-sentinel { height: 1px; }
+.archive-empty { margin: 0; min-height: 48svh; padding-top: 20svh; text-align: center; color: #777; }
+.archive-filter { position: absolute; pointer-events: none; }
+.archive-glass {
+  position: fixed;
+  inset: auto 0 0;
+  /* Align the glass edge with the center of the 1280 × 36 ray at 90vw. */
+  height: calc(var(--ray-bottom) + 1.265625vw);
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.archive-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  -webkit-backdrop-filter: blur(2px) saturate(1.12);
+  backdrop-filter: url("#archive-refraction") saturate(1.12);
+  background: linear-gradient(to bottom, #d5eaff04, #00000012);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.archive-glass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, transparent 22%, transparent 78%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, transparent 22%, transparent 78%, #000 96%, transparent);
+}
+.archive-ray {
+  position: fixed;
+  left: 50%;
+  bottom: var(--ray-bottom);
+  transform: translateX(-50%);
+  z-index: 2;
+  display: block;
+  width: 90%;
+  height: auto;
+  pointer-events: none;
+}
+@media (max-width: 700px) {
+  .archive-main { padding-top: 7svh; padding-bottom: max(6svh, env(safe-area-inset-bottom)); }
+  .archive-gallery { width: 96vw; margin-top: 8svh; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .archive-animation { transition: none; }
+}
+
