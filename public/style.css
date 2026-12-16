@@ -302,3 +302,6 @@ body.dark { background: #000; color: #ebebeb; }
   .thoughts-page .hero-image { --image-limit: calc(100vw - 40px); }
 }
 
+
+.dark.home-page :is(.location, time, small, nav) { color: #aaa; }
+.dark.home-page nav a:is(:hover, :focus-visible) { color: #fff; }
