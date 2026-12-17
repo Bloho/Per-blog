@@ -1,12 +1,10 @@
 [
   {
-    "slug": "what-i-think",
-    "title": "what I think about this ---",
-    "date": "2026-10-28",
+    "slug": "introduction",
+    "title": "about this site",
+    "date": "2026-12-18",
     "paragraphs": [
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed mollis justo vel ex sollicitudin, a condimentum ipsum porta. Nulla ut lorem euismod, pulvinar nunc sed, vestibulum ligula. Maecenas ante tellus, tristique a felis sit amet, vestibulum mollis enim. Donec et quam nec orci scelerisque commodo et sit amet tortor. Vivamus auctor risus sit amet elementum rhoncus. Ut massa turpis, gravida quis neque eget, rutrum malesuada ipsum. Proin volutpat, dui id tempor ullamcorper, tortor orci scelerisque nulla, et sodales augue ipsum at ipsum. Phasellus dapibus nibh sem, sed efficitur ligula efficitur aliquam. Morbi vel imperdiet ante, sed feugiat augue. Ut ultricies at sapien sed gravida.",
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed mollis justo vel ex sollicitudin, a condimentum ipsum porta. Nulla ut lorem euismod, pulvinar nunc sed, vestibulum ligula. Maecenas ante tellus, tristique a felis sit amet, vestibulum mollis enim. Donec et quam nec orci scelerisque commodo et sit amet tortor. Vivamus auctor risus sit amet elementum rhoncus. Ut massa turpis, gravida quis neque eget, rutrum malesuada ipsum. Proin volutpat, dui id tempor ullamcorper, tortor orci scelerisque nulla, et sodales augue ipsum at ipsum. Phasellus dapibus nibh sem, sed efficitur ligula efficitur aliquam. Morbi vel imperdiet ante, sed feugiat augue. Ut ultricies at sapien sed gravida."
-    ]
+      "i'll be using this website so showcase some of my work, and also to write blogs about -- let's say just interesting things that i'll be facing.",
   },
   {
     "slug": "my-shades",
