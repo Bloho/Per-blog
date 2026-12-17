@@ -64,7 +64,7 @@ for (const thought of thoughts) {
     link.append(word);
     rippleWords.push({ word, owner: link });
   }
-  link.href = 'thoughts.html?thought=' + encodeURIComponent(thought.slug);
+  link.href = '/thoughts?thought=' + encodeURIComponent(thought.slug);
   link.dataset.slug = thought.slug;
   link.addEventListener('pointerenter', event => {
     if (event.pointerType !== 'touch') {
