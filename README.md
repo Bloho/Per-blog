@@ -33,4 +33,4 @@ my favourite part is probably the [archive](https://4yu.xyz/archive). scroll dow
 
 ## where i used ai
 
-i designed the site in figma. one of the main reason of manking this entire site by myself, without the help of AI was to make sure I still have it. Codex helped me debug the image viewer, fill in missing files, and some help in setting up the urls in vercel. But, the entire codebase, atleast 99% of it is manual raw code by me with occasional formatting by Codex. 
+i designed the site in figma. one of the main reason of manking this entire site by myself, without the help of AI was to make sure I still have "it". Codex helped me debug the image viewer, fill in missing files, and some help in setting up the urls in vercel. But, the entire codebase, atleast 99% of it is manual raw code by me with occasional formatting by Codex. 
