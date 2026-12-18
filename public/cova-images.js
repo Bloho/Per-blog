@@ -1,1 +1,1 @@
-window.pageHeroImages = ["images/cova-hero/LA%20Tunnels%20Homeless%20Help%20Tunnel.webp","images/cova-hero/LA%20Tunnels%20Homeless.jpg","images/cova-hero/WhatsApp%20Image%202026-10-25%20at%2020.03.43.jpeg"];
+window.pageHeroImages = ["images/cova-hero/cards%20for%20cova.png","images/cova-hero/cova.gif","images/cova-hero/john.png"];

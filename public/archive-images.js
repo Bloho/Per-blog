@@ -1,1 +1,1 @@
-window.pageHeroImages = ["images/archive-hero/Void%20Image%20(1).jpg","images/archive-hero/Void%20Image%20(2).jpg","images/archive-hero/Void%20Image%20(3).jpg","images/archive-hero/Void%20Image%201280%20(1).png","images/archive-hero/Void%20Image%201280.png","images/archive-hero/Void%20Image.jpg"];
+window.pageHeroImages = ["images/archive-hero/All-back.png","images/archive-hero/All-front.png","images/archive-hero/flights.png","images/archive-hero/gandhi.png","images/archive-hero/metal-full.png","images/archive-hero/metal.png","images/archive-hero/progression.png"];
